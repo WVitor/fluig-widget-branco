@@ -1,0 +1,10 @@
+{
+  "/fluig": {
+    "target": "https://seu-servidor-fluig.com",
+    "secure": true,
+    "changeOrigin": true,
+    "pathRewrite": {
+      "^/fluig": ""
+    }
+  }
+}
